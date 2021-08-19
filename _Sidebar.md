@@ -1,0 +1,1 @@
+Vzít bj z g
