@@ -1,10 +1,18 @@
 Welcome to the GFdataset wiki!
 
-_GF dataset_ is prepared to have an initial step to discover possibilities of hybrid modelling.
+# _Grapf neural network Finite element dataset : GF dataset I._ 
 
-4 basic datasets 
+is created and prepared to have the initial basis to discover possibilities of hybrid modelling via methods mentioned within the name of the dataset.
 
-Each differs in complexity from nodes counting and topology for edges connecting them.
+4 basic datasets are built with an aim at a comparison of graph neural network (GNN) training and performing on graph structure extracted from a models based on finite element method (FEM).
+
+Each dataset differs in complexity from nodes counting and topology for edges connecting them.
+* Beam 2d 
+* [Beam 3D](https://github.com/KokBob/GFdataset/wiki/GF.Beam-3D)
+* Fibonacci spring 
+* Plane
+
+
 
 
 
