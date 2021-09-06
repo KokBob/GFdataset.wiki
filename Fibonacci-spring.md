@@ -2,6 +2,7 @@
 ## Description
 ### Material
 ### Mesh 
+![Mesh of FS for GNN](https://static.wixstatic.com/media/7ae5b2_1b10571289f34ecc996be14f91e5049a~mv2.png/v1/fill/w_600,h_330,al_c,q_85,usm_0.66_1.00_0.01/fibo-04.webp)
 ### Loads
 ## Graph characteristics
 
