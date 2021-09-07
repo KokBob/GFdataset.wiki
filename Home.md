@@ -12,6 +12,10 @@ Each dataset differs in complexity from nodes counting and topology for edges co
 * [Fibonacci spring](https://github.com/KokBob/GFdataset/wiki/Fibonacci-spring)
 * [Plane](https://github.com/KokBob/GFdataset/wiki/GF.Plane)
 
+Expectation of The sensor(s) strain gauge as input X , can be one node or even more.
+
+
+
 
 
 
