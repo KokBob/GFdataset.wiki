@@ -26,5 +26,7 @@ Total number of elements: 15266
 
 ![Boundary conditions and loads](https://static.wixstatic.com/media/7ae5b2_7d3d9eb55ac44bf08a545bda629d3922~mv2.png/v1/fill/w_600,h_255,al_c,q_85,usm_0.66_1.00_0.01/7ae5b2_7d3d9eb55ac44bf08a545bda629d3922~mv2.webp)
 
+![Equivalent stress at model overview](https://static.wixstatic.com/media/7ae5b2_7a874a2055b340e9a44c12a6bcc46735~mv2.png/v1/fill/w_600,h_255,al_c,q_85,usm_0.66_1.00_0.01/7ae5b2_7a874a2055b340e9a44c12a6bcc46735~mv2.webp)
+
 
 ## Graph characteristics
