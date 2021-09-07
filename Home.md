@@ -12,9 +12,13 @@ Each dataset differs in complexity from nodes counting and topology for edges co
 * [Fibonacci spring](https://github.com/KokBob/GFdataset/wiki/Fibonacci-spring)
 * [Plane](https://github.com/KokBob/GFdataset/wiki/GF.Plane)
 
-Expectation of The sensor(s) strain gauge as input __X , can be one node or even more.
+Expectation of The sensor(s) strain gauge as input __X , can be one node or even more. 
+Strain gauge can be glued or lasered on surface. 
+Amplifier of signal ...
 
-Output to train GNN is mises stress
+Output  Yto train GNN is mises stress, as value calculated from strain gauge
+
+Deformations (nodes position) are available.
 
 
 
