@@ -7,7 +7,7 @@ Familiarizing with how to work with a more real application.
 The plane model is one half 
 
 ### Material
-Steel 
+Steel E=210E6 MPa, mu=0.3
 
 ### Mesh 
 
