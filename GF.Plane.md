@@ -16,5 +16,12 @@ Steel E=210E6 MPa, mu=0.3
 Total number of nodes: 4758
 Total number of elements: 15266
       15266 linear tetrahedral elements of type C3D4
-### Loads
+
+### Loads and BCS
+Gravity 9780 mm.s-2
+Pressure uniform 100 MPa
+The symmetry of the plane in the characteristic middle 
+Fixed position at space ![Boundary conditions and loads](https://static.wixstatic.com/media/7ae5b2_7d3d9eb55ac44bf08a545bda629d3922~mv2.png/v1/fill/w_600,h_255,al_c,q_85,usm_0.66_1.00_0.01/7ae5b2_7d3d9eb55ac44bf08a545bda629d3922~mv2.webp)
+
+
 ## Graph characteristics
