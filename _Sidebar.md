@@ -1,1 +1,1 @@
-Vzít bj z g
+Wooo
