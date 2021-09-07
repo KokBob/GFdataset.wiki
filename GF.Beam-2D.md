@@ -2,9 +2,15 @@
 To have the "Hello world of GNNFEM" dataset simpliest model as possible which can be easily supported by standard mechanic equation(s)
 
 ## Description
-Beam 
+Beam dedined as shell 
 
 ### Material
+Steel E=210E6 MPa, mu=0.3
 ### Mesh 
-### Loads
+S4
+### Loads and Boundary conditions
+See the figure
+
+
 ## Graph characteristics
+
