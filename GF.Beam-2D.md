@@ -15,6 +15,9 @@ See the figure
 ![Beam 2D smis](https://static.wixstatic.com/media/7ae5b2_4732f955316b43508cb33bfeb9973d6c~mv2.png/v1/fill/w_600,h_259,al_c,q_85,usm_0.66_1.00_0.01/7ae5b2_4732f955316b43508cb33bfeb9973d6c~mv2.webp)
 
 ## Graph characteristics
+Graph consists out of:
+* len_U = 33 ... Number of nodes
+* len_V = ... Number of edges defined by connections between elements of beam
 
 ### Graph input and output data
    * len_X = 6  ... number of input nodes
