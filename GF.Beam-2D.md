@@ -14,5 +14,10 @@ S4
 See the figure
 ![Beam 2D smis](https://static.wixstatic.com/media/7ae5b2_4732f955316b43508cb33bfeb9973d6c~mv2.png/v1/fill/w_600,h_259,al_c,q_85,usm_0.66_1.00_0.01/7ae5b2_4732f955316b43508cb33bfeb9973d6c~mv2.webp)
 
+
+### Graph input and output data
+
+![Beam 2D : inputs for graph](https://static.wixstatic.com/media/7ae5b2_4bef0647ba19420483ac2b45e8532dab~mv2.png/v1/fill/w_600,h_259,al_c,q_85,usm_0.66_1.00_0.01/7ae5b2_4bef0647ba19420483ac2b45e8532dab~mv2.webp)
+
 ## Graph characteristics
 
