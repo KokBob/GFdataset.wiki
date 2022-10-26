@@ -2,8 +2,8 @@ Input file (INP) is mainly consisting from information regarding vertices positi
 
 ```mermaid
 graph TD;
-INP --> Nodes and edges --> adjacency matrix ;
-RES --> y ;
+  INP-->Nodes and edges-->adjacency matrix ;
+  RES-->y ;
 ```
 
 
